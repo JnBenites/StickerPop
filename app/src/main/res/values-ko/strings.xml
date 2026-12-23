@@ -5,4 +5,6 @@
     <string name="size_px">%1$dpx</string>
     <string name="permission_description">스티커가 다른 앱 위에 플로팅하려면, 허가가 필요합니다.</string>
     <string name="grant_permission">허가</string>
+    <string name="subtitle">너의 떠다니는 스티커들</string>
+    <string name="missing_permission">오버레이 권한이 없습니다</string>
 </resources>
